@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "source": "LiteLLM community price list",
  "tools": [
   {
@@ -449,6 +449,12 @@
    "src": "fal_ai"
   },
   {
+   "n": "alibaba/happy-wan",
+   "k": "sec",
+   "p": 0.2,
+   "src": "fal_ai"
+  },
+  {
    "n": "alibaba/wan-3.0",
    "k": "sec",
    "p": 0.2,
@@ -536,12 +542,6 @@
    "n": "bria/expand",
    "k": "img",
    "p": 0.04,
-   "src": "fal_ai"
-  },
-  {
-   "n": "bria/extract-object",
-   "k": "img",
-   "p": 0.02,
    "src": "fal_ai"
   }
  ]
