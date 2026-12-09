@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "source": "LiteLLM community price list",
  "tools": [
   {
@@ -31,8 +31,8 @@
     "k": "img",
     "min": 0.0336,
     "max": 0.15,
-    "med": 0.0672,
-    "n": 36
+    "med": 0.045,
+    "n": 39
    }
   },
   {
@@ -451,7 +451,7 @@
   {
    "n": "alibaba/happy-wan",
    "k": "sec",
-   "p": 0.2,
+   "p": 0.1,
    "src": "fal_ai"
   },
   {
