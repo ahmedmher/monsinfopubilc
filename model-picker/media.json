@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "source": "LiteLLM community price list",
  "tools": [
   {
@@ -146,7 +146,7 @@
     "min": 0.004,
     "max": 0.3,
     "med": 0.04,
-    "n": 24
+    "n": 25
    }
   },
   {
@@ -316,9 +316,9 @@
    "pr": {
     "k": "sec",
     "min": 0.017,
-    "max": 0.45,
+    "max": 0.1625,
     "med": 0.08,
-    "n": 32
+    "n": 31
    }
   },
   {
@@ -493,7 +493,13 @@
   {
    "n": "blackforestlabs/flux-3-max",
    "k": "sec",
-   "p": 0.1105,
+   "p": 0.17,
+   "src": "fal_ai"
+  },
+  {
+   "n": "blackforestlabs/flux-3.1",
+   "k": "sec",
+   "p": 0.06,
    "src": "fal_ai"
   },
   {
@@ -534,12 +540,6 @@
   },
   {
    "n": "bria/eraser",
-   "k": "img",
-   "p": 0.04,
-   "src": "fal_ai"
-  },
-  {
-   "n": "bria/expand",
    "k": "img",
    "p": 0.04,
    "src": "fal_ai"
