@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "source": "LiteLLM community price list",
  "tools": [
   {
@@ -499,7 +499,7 @@
   {
    "n": "blackforestlabs/flux-3.1",
    "k": "sec",
-   "p": 0.06,
+   "p": 0.05,
    "src": "fal_ai"
   },
   {
