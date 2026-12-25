@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "source": "LiteLLM community price list",
  "tools": [
   {
@@ -318,7 +318,7 @@
     "min": 0.017,
     "max": 0.1625,
     "med": 0.08,
-    "n": 31
+    "n": 33
    }
   },
   {
