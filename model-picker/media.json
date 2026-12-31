@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-31",
  "source": "LiteLLM community price list",
  "tools": [
   {
@@ -455,6 +455,12 @@
    "src": "fal_ai"
   },
   {
+   "n": "alibaba/qwen-image-3.5",
+   "k": "img",
+   "p": 0.012,
+   "src": "fal_ai"
+  },
+  {
    "n": "alibaba/wan-3.0",
    "k": "sec",
    "p": 0.2,
@@ -534,12 +540,6 @@
   },
   {
    "n": "bria/embed-product",
-   "k": "img",
-   "p": 0.04,
-   "src": "fal_ai"
-  },
-  {
-   "n": "bria/eraser",
    "k": "img",
    "p": 0.04,
    "src": "fal_ai"
