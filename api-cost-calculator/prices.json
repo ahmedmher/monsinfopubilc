@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2027-01-01",
  "source": "LiteLLM community price list",
  "models": [
   {
@@ -204,9 +204,9 @@
    "id": "gemini-3.8-flash",
    "n": "Gemini 3.8 Flash",
    "p": "Google",
-   "i": 0.75,
-   "o": 3.75,
-   "c": 0.075,
+   "i": 1.5,
+   "o": 7.5,
+   "c": 0.15,
    "x": 1048576,
    "rl": 1,
    "v": 1
@@ -362,6 +362,24 @@
    "f": "output",
    "old": 20.0,
    "new": 30.0
+  },
+  {
+   "id": "gemini-3.8-flash",
+   "n": "Gemini 3.8 Flash",
+   "p": "Google",
+   "d": "2027-01-01",
+   "f": "input",
+   "old": 0.75,
+   "new": 1.5
+  },
+  {
+   "id": "gemini-3.8-flash",
+   "n": "Gemini 3.8 Flash",
+   "p": "Google",
+   "d": "2027-01-01",
+   "f": "output",
+   "old": 3.75,
+   "new": 7.5
   }
  ]
 }
